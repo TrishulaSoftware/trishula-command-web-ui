@@ -1,0 +1,130 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectTitle": "Trishula Command Web UI",
+  "architect": "Cliff Finneyfrock",
+  "lastUpdated": "2026-12-20T21:30:00.000Z",
+  "workstreams": [
+    {
+      "id": "ws-core",
+      "name": "1.0 Static Portal & Architecture",
+      "description": "Next.js static export configuration, strict TypeScript schema, and GitHub Pages readiness.",
+      "tasks": [
+        {
+          "id": "ws-core-1",
+          "code": "WBS.1.1",
+          "title": "Configure Next.js static export for GitHub Pages",
+          "owner": "Cliff Finneyfrock",
+          "status": "done",
+          "priority": "high",
+          "progress": 100
+        },
+        {
+          "id": "ws-core-2",
+          "code": "WBS.1.2",
+          "title": "Define command_web_state.json schema validator",
+          "owner": "Cliff Finneyfrock",
+          "status": "done",
+          "priority": "critical",
+          "progress": 100
+        },
+        {
+          "id": "ws-core-3",
+          "code": "WBS.1.3",
+          "title": "Wire localStorage persistence with import/export",
+          "owner": "Cliff Finneyfrock",
+          "status": "in_progress",
+          "priority": "high",
+          "progress": 65
+        }
+      ]
+    },
+    {
+      "id": "ws-telemetry",
+      "name": "2.0 Telemetry & Ring Buffer Feed",
+      "description": "Live metrics cards, health status indicators, and latency budget tracking.",
+      "tasks": [
+        {
+          "id": "ws-telemetry-1",
+          "code": "WBS.2.1",
+          "title": "Integrate telemetry ringbuffer summary cards",
+          "owner": "Cliff Finneyfrock",
+          "status": "done",
+          "priority": "high",
+          "progress": 100
+        },
+        {
+          "id": "ws-telemetry-2",
+          "code": "WBS.2.2",
+          "title": "Add hash-gate verification badge readout",
+          "owner": "Cliff Finneyfrock",
+          "status": "pending",
+          "priority": "medium",
+          "progress": 0
+        }
+      ]
+    },
+    {
+      "id": "ws-qa",
+      "name": "3.0 Verification & Deployment Gate",
+      "description": "Automated unit tests, clean production build, and static artifact audit.",
+      "tasks": [
+        {
+          "id": "ws-qa-1",
+          "code": "WBS.3.1",
+          "title": "Run Vitest unit suite on stateStore helpers",
+          "owner": "Cliff Finneyfrock",
+          "status": "in_progress",
+          "priority": "critical",
+          "progress": 50
+        },
+        {
+          "id": "ws-qa-2",
+          "code": "WBS.3.2",
+          "title": "Verify static export bundle via npm run build",
+          "owner": "Cliff Finneyfrock",
+          "status": "pending",
+          "priority": "critical",
+          "progress": 0
+        }
+      ]
+    }
+  ],
+  "telemetry": [
+    {
+      "id": "tel-latency",
+      "label": "State Sync Latency",
+      "value": 12.4,
+      "unit": "ms",
+      "delta": -1.8,
+      "status": "healthy",
+      "updatedAt": "2026-12-20T21:30:00.000Z"
+    },
+    {
+      "id": "tel-uptime",
+      "label": "Static Portal Uptime",
+      "value": 99.98,
+      "unit": "%",
+      "delta": 0.02,
+      "status": "healthy",
+      "updatedAt": "2026-12-20T21:30:00.000Z"
+    },
+    {
+      "id": "tel-queue",
+      "label": "Pending Directives",
+      "value": 3,
+      "unit": "items",
+      "delta": -2,
+      "status": "warning",
+      "updatedAt": "2026-12-20T21:30:00.000Z"
+    },
+    {
+      "id": "tel-hash",
+      "label": "SHA-256 Gate Pass Rate",
+      "value": 100,
+      "unit": "%",
+      "delta": 0,
+      "status": "healthy",
+      "updatedAt": "2026-12-20T21:30:00.000Z"
+    }
+  ]
+}
